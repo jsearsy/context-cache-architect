@@ -1,0 +1,30 @@
+{
+  "name": "context-cache-architect",
+  "owner": {
+    "name": "Hypnotic Assembly LLC",
+    "url": "https://github.com/jsearsy"
+  },
+  "plugins": [
+    {
+      "name": "context-cache-architect",
+      "source": "./plugin",
+      "displayName": "Context & Prompt-Cache Architect",
+      "version": "1.0.0",
+      "description": "Read-only advisor that audits AI instruction files for context bloat, duplicated rules, and prompt-cache busting, then drafts ICM blueprints to cut uncached token spend.",
+      "author": {
+        "name": "Hypnotic Assembly LLC",
+        "url": "https://github.com/jsearsy"
+      },
+      "homepage": "https://github.com/jsearsy/context-cache-architect#readme",
+      "repository": "https://github.com/jsearsy/context-cache-architect",
+      "license": "MIT",
+      "keywords": [
+        "context-optimization",
+        "prompt-caching",
+        "token-cost",
+        "icm",
+        "claude-code"
+      ]
+    }
+  ]
+}
