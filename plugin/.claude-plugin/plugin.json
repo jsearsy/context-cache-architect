@@ -1,7 +1,7 @@
 {
   "name": "context-cache-architect",
   "displayName": "Context & Prompt-Cache Architect",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read-only advisor that audits repository AI instruction and rules files for context bloat, duplicated guidance, and prompt-cache busting patterns, then drafts Instruction & Context Modularization (ICM) blueprints to cut uncached token spend.",
   "author": {
     "name": "Hypnotic Assembly LLC",
